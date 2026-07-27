@@ -1,0 +1,24 @@
+{
+  "short_name": "معكم",
+  "name": "منصة معكم | الخواطر والتدبر",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F9F7F2",
+  "theme_color": "#5A5A40",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "description": "منصة تفاعلية إبداعية تجمع بين عمق الكلمة الإيمانية ورصانة الطرح الأخلاقي"
+}

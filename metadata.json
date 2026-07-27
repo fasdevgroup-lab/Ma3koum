@@ -1,0 +1,6 @@
+{
+  "name": "منصة معكم | الخواطر والتدبر",
+  "description": "منصة إبداعية تفاعلية تتابع وتدفع وتنشر وتجمع وتوثق الخواطر والتدبرات الإيمانية والأخلاقية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

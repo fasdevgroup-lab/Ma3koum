@@ -1,0 +1,20 @@
+{
+  "appId": "com.maakum.app",
+  "appName": "معكم",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#F9F7F2",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#5A5A40"
+    }
+  }
+}
